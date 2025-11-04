@@ -119,7 +119,7 @@ Your mod can use any license you choose.
 ## 🏆 Credits
 
 ### Template Author
-**Lille** - Edge Gaming
+**Lille**
 
 ### Contributors
 See [Contributors](https://github.com/Minecraft-Mods-By-Lille/Template_modFolder/graphs/contributors) for everyone who has helped improve this template.
