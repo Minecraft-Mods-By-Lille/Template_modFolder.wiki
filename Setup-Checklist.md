@@ -2,6 +2,17 @@
 
 Use this checklist when creating a new mod from this template.
 
+## 📋 Before You Start
+
+Make sure you have:
+- Java 21 or newer installed
+- VS Code (or preferred IDE)
+- Git (optional, recommended)
+
+**First time?** Follow along with the [Setup Instructions](Setup-Instructions) page for detailed explanations of each step.
+
+---
+
 ## ☐ Step 1: Copy Template
 - [ ] Copy the entire "Template Mod Folder" to a new location
 - [ ] Rename the folder to your mod's name

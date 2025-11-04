@@ -2,6 +2,21 @@
 
 This is a NeoForge mod template for Minecraft 1.21.1. Follow these steps to set up your new mod:
 
+## Prerequisites
+
+Before you begin, make sure you have:
+- ✅ **Java 21** or newer installed ([Download here](https://adoptium.net/))
+- ✅ **VS Code** (recommended) or another IDE
+- ✅ **Git** (optional, but recommended for version control)
+
+**Verify Java installation:**
+```bash
+java -version
+```
+You should see Java version 21 or higher.
+
+---
+
 ## Step 1: Update Mod Properties
 
 Edit `gradle.properties` and change the following properties:

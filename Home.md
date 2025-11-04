@@ -2,6 +2,9 @@
 
 A complete, ready-to-use template for creating Minecraft 1.21.1 mods with NeoForge. Everything you need to start developing mods quickly and efficiently.
 
+> **👋 New to modding?** Start with the [Setup Checklist](Setup-Checklist) for a guided walkthrough!  
+> **🚀 Experienced modder?** Jump straight to the [Quick Start](#-quick-start) below.
+
 ## 🚀 Quick Start
 
 1. **Copy or clone** this template
